@@ -67,6 +67,7 @@ describing a new feature, its rationale and a reference implementation in `sth-c
 | [44](SHIPS/SHIP-44.md) | Wallet Stream API - REST over iroh (`netfory/api/1`), push subscriptions (`sth/events/1`), MessagePack frames, WebSocket bridge | Standards Track | Networking / Interface      | Active   |
 | [45](SHIPS/SHIP-45.md) | Network Autonomy Double-Forge Guard, Relay Guard, sthpq Address Book and Mainline DHT Discovery                                 | Standards Track | Networking / Protocol       | Active   |
 | [46](SHIPS/SHIP-46.md) | Pruned Child DEX Database and Token-to-Token Market Abstraction                                                                 | Standards Track | Core / Market               | Draft    |
+| [47](SHIPS/SHIP-47.md) | Full Nodes and Light Nodes - Pruned History, Node Type Signalling and Bounded Main-Database Growth | Standards Track | Core / Networking / Interface | Active |
 
 
 
